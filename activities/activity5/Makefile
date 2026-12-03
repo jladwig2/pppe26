@@ -6,7 +6,7 @@
 #   make check        verify fingerprints and check the index on 4 threads
 #   make bench     Part 3: the index's insert rate at each shard and thread count
 
-OPENCILK ?= $(HOME)/opencilk
+OPENCILK ?= /opt/opencilk
 CILK_CXX ?= $(OPENCILK)/bin/clang++
 CXXFLAGS = -std=c++17 -O3 -Wall
 
